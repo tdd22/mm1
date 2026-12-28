@@ -1,0 +1,20 @@
+[Unit]
+Description=Incremental financial report monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=finance
+Group=finance
+WorkingDirectory=/opt/financial-crawl/server_monitor
+EnvironmentFile=/etc/financial-report-monitor.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/financial-crawl/.venv/bin/python monitor.py --config /etc/financial-report-monitor.json sync
+Nice=10
+PrivateTmp=true
+NoNewPrivileges=true
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

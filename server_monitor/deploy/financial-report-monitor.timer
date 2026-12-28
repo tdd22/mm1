@@ -1,0 +1,12 @@
+[Unit]
+Description=Check for new financial reports every hour
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=1h
+RandomizedDelaySec=5min
+Persistent=true
+Unit=financial-report-monitor.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,25 @@
+{
+  "output_root": "/data/financial-reports",
+  "since_year": 2006,
+  "request_timeout": 90,
+  "request_retries": 3,
+  "sec_user_agent": "financial-report-monitor your-email@example.com",
+  "proxy": "",
+  "webhook_url": "",
+  "companies": [
+    {"key":"tsmc","name":"台积电","aliases":["TSMC","TSM"],"enabled":true,"sources":[{"type":"tsmc_ir","url":"https://investor.tsmc.com/english/financial-reports"}]},
+    {"key":"smic","name":"中芯国际","aliases":["SMIC","SIMC","688981"],"enabled":true,"sources":[{"type":"cninfo","code":"688981","org_id":"gshk0000981"}]},
+    {"key":"hua_hong","name":"华虹半导体","aliases":["华鸿集团","Hua Hong","688347"],"enabled":true,"sources":[{"type":"cninfo","code":"688347","org_id":"9900029531"}]},
+    {"key":"nvidia","name":"英伟达","aliases":["NVIDIA","NVDA"],"enabled":true,"ciks":["0001045810"],"sources":[{"type":"sec"}]},
+    {"key":"amd","name":"AMD","aliases":["AMD"],"enabled":true,"ciks":["0000002488"],"sources":[{"type":"sec"}]},
+    {"key":"intel","name":"Intel","aliases":["INTC"],"enabled":true,"ciks":["0000050863"],"sources":[{"type":"sec"}]},
+    {"key":"alphabet","name":"Alphabet_Google","aliases":["Google","Alphabet","GOOG","GOOGL"],"enabled":true,"ciks":["0001288776","0001652044"],"sources":[{"type":"sec"}]},
+    {"key":"microsoft","name":"Microsoft","aliases":["MSFT"],"enabled":true,"ciks":["0000789019"],"sources":[{"type":"sec"}]},
+    {"key":"meta","name":"Meta_Facebook","aliases":["Meta","Facebook","META"],"enabled":true,"ciks":["0001326801"],"sources":[{"type":"sec"}]},
+    {"key":"amazon","name":"Amazon","aliases":["AMZN","AWS","亚马逊"],"enabled":true,"ciks":["0001018724"],"sources":[{"type":"sec"}]},
+    {"key":"samsung","name":"三星","aliases":["Samsung","005930.KS"],"enabled":true,"sources":[{"type":"samsung_ir","url":"https://www.samsung.com/global/ir/financial-information/audited-financial-statements/"},{"type":"dart","corp_code":"00126380"}]},
+    {"key":"micron","name":"Micron","aliases":["美光","MU"],"enabled":true,"ciks":["0000723125"],"sources":[{"type":"sec"}]},
+    {"key":"sk_hynix","name":"SK海力士","aliases":["SK hynix","海力士","000660.KS"],"enabled":true,"sources":[{"type":"dart","corp_code":"00164779"}]},
+    {"key":"cxmt","name":"长鑫科技","aliases":["长鑫","CXMT","688825"],"enabled":true,"sources":[{"type":"cninfo","code":"688825","org_id":"9920000008"}]}
+  ]
+}
